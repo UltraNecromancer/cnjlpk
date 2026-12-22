@@ -1,6 +1,6 @@
 # 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
 [versions]
-kotlin = "2.2.10"
+kotlin = "2.5.0"
 bouncycastle = "1.80"
 junit = "4.13.2"
 
